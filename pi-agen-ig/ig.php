@@ -16,6 +16,8 @@ define('IG_GRAPH', 'https://graph.facebook.com/v27.0');
 define('IG_APP_ID', '2200853677204763');
 define('IG_CONFIG_ID', '1943616380348015');
 define('IG_AKUN', 'pragmaintegra');
+define('IG_ANTREAN', IG_AKAR . '/ig-antrean.json');
+define('IG_KOLAB_BAKU', ['ariefpaderi']);
 
 function ig_muat(): array {
     if (!is_file(IG_BERKAS)) return [];
@@ -128,6 +130,41 @@ function ig_api(string $metode, string $jalur, array $data = []): array {
     return $r['json'];
 }
 
+/* ---------- Antrean terbit terjadwal (dijalankan cron ig-cron.php) ---------- */
+
+function ig_antrean_muat(): array {
+    if (!is_file(IG_ANTREAN)) return [];
+    $j = json_decode((string) file_get_contents(IG_ANTREAN), true);
+    return is_array($j) ? $j : [];
+}
+function ig_antrean_simpan(array $q): void {
+    $tmp = IG_ANTREAN . '.tmp';
+    file_put_contents($tmp, json_encode(array_values($q), JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+    rename($tmp, IG_ANTREAN);
+}
+/** Terbitkan semua butir antrean yang sudah jatuh tempo. Dipanggil cron tiap beberapa menit. */
+function ig_antrean_jalankan(): array {
+    $fp = fopen(IG_AKAR . '/ig-antrean.lock', 'c');
+    if (!$fp || !flock($fp, LOCK_EX | LOCK_NB)) return ['sibuk' => true];
+    $q = ig_antrean_muat(); $hasil = [];
+    foreach ($q as &$b) {
+        if (($b['status'] ?? '') !== 'menunggu' || strtotime($b['waktu']) > time()) continue;
+        try {
+            $r = ig_jalankan('ig_terbitkan', ['container_id' => $b['container_id']]);
+            if (!empty($r['terbit'])) { $b['status'] = 'terbit'; $b['permalink'] = $r['permalink']; $b['media_id'] = $r['media_id']; $b['terbit_pada'] = date('c'); }
+            else { $b['percobaan'] = ($b['percobaan'] ?? 0) + 1; if ($b['percobaan'] >= 6) $b['status'] = 'gagal'; $b['catatan'] = $r['status'] ?? ''; }
+        } catch (Throwable $e) {
+            $b['percobaan'] = ($b['percobaan'] ?? 0) + 1; $b['galat'] = $e->getMessage();
+            if ($b['percobaan'] >= 3) $b['status'] = 'gagal';
+        }
+        $hasil[] = $b;
+    }
+    unset($b);
+    ig_antrean_simpan($q);
+    flock($fp, LOCK_UN);
+    return $hasil;
+}
+
 /* ---------- Alat MCP ---------- */
 
 function ig_daftar_alat(): array {
@@ -145,6 +182,22 @@ function ig_daftar_alat(): array {
                 'caption' => ['type' => 'string'],
                 'kolaborator' => ['type' => 'array', 'items' => ['type' => 'string'], 'description' => 'username tanpa @, maks 3 (mis. ariefpaderi)'],
             ], 'required' => ['gambar', 'caption']],
+        ],
+        [
+            'name' => 'ig_jadwalkan',
+            'description' => 'Jadwalkan kontainer carousel dari ig_siapkan_carousel untuk terbit otomatis di server pada waktu tertentu (cron PI Agen tiap 5 menit). Kontainer Instagram kedaluwarsa 24 jam setelah dibuat, jadi waktu terbit harus < 24 jam dari pembuatan.',
+            'inputSchema' => ['type' => 'object', 'properties' => [
+                'container_id' => ['type' => 'string'],
+                'waktu' => ['type' => 'string', 'description' => 'ISO 8601 dengan zona, mis. 2026-11-30T11:00:00+07:00'],
+                'label' => ['type' => 'string', 'description' => 'mis. 2026-11-30 11.00 — judul konten'],
+            ], 'required' => ['container_id', 'waktu']],
+        ],
+        [
+            'name' => 'ig_antrean',
+            'description' => 'Lihat antrean terbit Instagram terjadwal (status menunggu/terbit/gagal, permalink). Opsional batalkan satu butir dengan container_id.',
+            'inputSchema' => ['type' => 'object', 'properties' => [
+                'batalkan' => ['type' => 'string', 'description' => 'container_id yang dibatalkan (opsional)'],
+            ]],
         ],
         [
             'name' => 'ig_terbitkan',
@@ -200,14 +253,42 @@ function ig_jalankan(string $nama, array $a) {
                 curl_multi_remove_handle($mh, $ch); curl_close($ch);
             }
             curl_multi_close($mh);
+            // Ulangi slide yang gagal (galat sementara Instagram), berurutan, maks 2 kali.
+            for ($coba = 0; $coba < 2 && $galat; $coba++) {
+                sleep(2);
+                foreach (array_keys($galat) as $no) {
+                    $r = ig_http('POST', IG_GRAPH . '/' . $uid . '/media', ['image_url' => $gambar[$no - 1], 'is_carousel_item' => 'true', 'access_token' => $token]);
+                    if (!empty($r['json']['id'])) { $anak[$no - 1] = $r['json']['id']; unset($galat[$no]); }
+                    else $galat[$no] = ig_bersih($r['json']);
+                }
+            }
             if ($galat) throw new Exception('Gagal membuat kontainer slide: ' . json_encode($galat, JSON_UNESCAPED_UNICODE));
             ksort($anak);
             $param = ['media_type' => 'CAROUSEL', 'children' => implode(',', $anak), 'caption' => (string) $a['caption']];
-            $kol = array_slice(array_values(array_filter((array) ($a['kolaborator'] ?? []))), 0, 3);
+            $kol = array_key_exists('kolaborator', $a) ? array_slice(array_values(array_filter((array) $a['kolaborator'])), 0, 3) : IG_KOLAB_BAKU;
             if ($kol) $param['collaborators'] = json_encode(array_map(fn($x) => ltrim($x, '@'), $kol));
             $c = ig_api('POST', '/' . $uid . '/media', $param);
             return ['container_id' => $c['id'] ?? null, 'jumlah_slide' => count($anak), 'kolaborator' => $kol,
                 'catatan' => 'Belum terbit. Panggil ig_terbitkan dengan container_id ini setelah disetujui.'];
+
+        case 'ig_jadwalkan':
+            $cid = preg_replace('/\D/', '', (string) ($a['container_id'] ?? ''));
+            $t = strtotime((string) ($a['waktu'] ?? ''));
+            if (!$cid || !$t) throw new Exception('container_id dan waktu (ISO 8601) wajib.');
+            $q = ig_antrean_muat();
+            foreach ($q as $b) if ($b['container_id'] === $cid && $b['status'] === 'menunggu') throw new Exception('Kontainer ini sudah ada di antrean.');
+            $q[] = ['container_id' => $cid, 'waktu' => date('c', $t), 'label' => (string) ($a['label'] ?? ''), 'status' => 'menunggu', 'dibuat' => date('c')];
+            $q = array_slice($q, -200);
+            ig_antrean_simpan($q);
+            return ['dijadwalkan' => true, 'waktu' => date('c', $t), 'menunggu' => count(array_filter($q, fn($b) => $b['status'] === 'menunggu'))];
+
+        case 'ig_antrean':
+            $q = ig_antrean_muat();
+            if (!empty($a['batalkan'])) {
+                foreach ($q as &$b) if ($b['container_id'] === (string) $a['batalkan'] && $b['status'] === 'menunggu') $b['status'] = 'dibatalkan';
+                unset($b); ig_antrean_simpan($q);
+            }
+            return ['antrean' => array_slice($q, -30)];
 
         case 'ig_terbitkan':
             $d = ig_muat();
