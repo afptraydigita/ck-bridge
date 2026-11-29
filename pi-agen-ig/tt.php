@@ -95,13 +95,13 @@ function tt_tukar_kode(string $kode, string $state): array {
     $d['token_waktu'] = time();
     tt_simpan($d);
     $u = tt_api_get_user($d['access_token']);
-    $d['username'] = $u['username'] ?? null; $d['display_name'] = $u['display_name'] ?? null;
+    $d['username'] = $u['username'] ?? ($d['username'] ?? null); $d['display_name'] = $u['display_name'] ?? null; $d['avatar_url'] = $u['avatar_url'] ?? null;
     tt_simpan($d);
-    return ['username' => $d['username'], 'display_name' => $d['display_name'], 'scope' => $d['scope']];
+    return ['username' => $d['username'], 'display_name' => $d['display_name'], 'scope' => $d['scope'], 'open_id' => $d['open_id'] ?? null];
 }
 
 function tt_api_get_user(string $token): array {
-    $ch = curl_init(TT_API . '/user/info/?fields=open_id,username,display_name');
+    $ch = curl_init(TT_API . '/user/info/?fields=open_id,display_name,avatar_url');
     curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 15, CURLOPT_HTTPHEADER => ['Authorization: Bearer ' . $token]]);
     $j = json_decode((string) curl_exec($ch), true); curl_close($ch);
     return $j['data']['user'] ?? [];
