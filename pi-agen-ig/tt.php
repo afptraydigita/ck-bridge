@@ -195,6 +195,7 @@ function tt_antrean_simpan(array $q): void {
 function tt_antrean_jalankan(): array {
     $fp = fopen(IG_AKAR . '/tt-antrean.lock', 'c');
     if (!$fp || !flock($fp, LOCK_EX | LOCK_NB)) return ['sibuk' => true];
+    if (empty(tt_muat()['access_token'])) { flock($fp, LOCK_UN); return []; } // tunggu TikTok disambungkan
     $q = tt_antrean_muat(); $hasil = []; $terkirim = 0;
     foreach ($q as &$b) {
         if (($b['status'] ?? '') !== 'menunggu' || strtotime($b['waktu']) > time()) continue;
