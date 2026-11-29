@@ -18,6 +18,7 @@ define('IG_CONFIG_ID', '1943616380348015');
 define('IG_AKUN', 'pragmaintegra');
 define('IG_ANTREAN', IG_AKAR . '/ig-antrean.json');
 define('IG_KOLAB_BAKU', ['ariefpaderi']);
+require_once __DIR__ . '/tt.php';
 
 function ig_muat(): array {
     if (!is_file(IG_BERKAS)) return [];
@@ -168,6 +169,10 @@ function ig_antrean_jalankan(): array {
 /* ---------- Alat MCP ---------- */
 
 function ig_daftar_alat(): array {
+    return array_merge(ig_daftar_alat_ig(), tt_daftar_alat());
+}
+
+function ig_daftar_alat_ig(): array {
     return [
         [
             'name' => 'ig_status',
@@ -210,6 +215,7 @@ function ig_daftar_alat(): array {
 }
 
 function ig_jalankan(string $nama, array $a) {
+    if (strpos($nama, 'ig_tiktok_') === 0) return tt_jalankan($nama, $a);
     switch ($nama) {
         case 'ig_status':
             $d = ig_muat();
