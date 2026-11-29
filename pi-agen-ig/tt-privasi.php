@@ -5,7 +5,7 @@
 <p>Pragma Integra Publisher adalah alat internal yang hanya dipakai staf Pragma Integra untuk akun TikTok milik firma. Alat ini mengirim carousel edukasi buatan firma ke kotak masuk TikTok akun tersebut sebagai draf.</p>
 <h2>Data yang kami terima dari TikTok</h2>
 <ul><li><b>user.info.basic</b>: ID terbuka (open_id), nama tampilan, dan avatar, hanya untuk memastikan akun yang masuk adalah akun firma dan menampilkannya di dasbor.</li>
-<li><b>Token akses dan token penyegaran</b> dari TikTok, disimpan terenkripsi oleh sistem berkas server di luar folder publik, hanya untuk mengirim draf atas permintaan pengguna.</li></ul>
+<li><b>Token akses dan token penyegaran</b> dari TikTok, disimpan di server di luar folder publik dengan izin akses terbatas, hanya untuk mengirim draf atas permintaan pengguna.</li></ul>
 <h2>Yang tidak kami lakukan</h2>
 <ul><li>Kami tidak menerbitkan konten atas nama pengguna; pengguna menyelesaikan dan menerbitkan sendiri di aplikasi TikTok.</li>
 <li>Kami tidak mengumpulkan video, pengikut, pesan, atau data lain akun TikTok, dan tidak membagikan data apa pun kepada pihak ketiga.</li></ul>
