@@ -48,7 +48,7 @@ if ($masuk) {
 <div class="card"><h2>Kirim carousel edukasi Pragma Integra ke TikTok Anda</h2>
 <p>Alat internal Firma Hukum Pragma Integra. Masuk dengan akun TikTok firma, pilih carousel yang sudah disiapkan, lalu kirim ke kotak masuk TikTok Anda sebagai draf. Anda menyelesaikan, menambah musik, dan menerbitkan sendiri di aplikasi TikTok. Alat ini tidak pernah menerbitkan atas nama Anda.</p>
 <p><a class="btn" href="?login=1">Lanjutkan dengan TikTok</a></p>
-<small>Data yang dipakai: ID terbuka, nama tampilan, dan avatar (user.info.basic) untuk menampilkan akun yang masuk; izin video.upload untuk mengirim draf. <a href="https://pragmaintegra.com/privacy-policy/">Kebijakan Privasi</a></small></div>
+<small>Data yang dipakai: ID terbuka, nama tampilan, dan avatar (user.info.basic) untuk menampilkan akun yang masuk; izin video.upload untuk mengirim draf. <a href="tt-privasi.php">Kebijakan Privasi</a> · <a href="tt-ketentuan.php">Ketentuan Layanan</a></small></div>
 <?php else: ?>
 <?php if ($pesan): ?><div class="card <?= !empty($pesan['ok']) ? 'ok' : 'err' ?>" style="margin-bottom:16px">
 <?php if (!empty($pesan['ok'])): ?><b>Terkirim ke kotak masuk TikTok.</b> Buka aplikasi TikTok → Kotak masuk → notifikasi dari Pragma Integra Publisher untuk menyelesaikan dan menerbitkan. <small>publish_id: <?= $e($pesan['publish_id']) ?> · status: <?= $e($pesan['status'] ?? '-') ?></small>
