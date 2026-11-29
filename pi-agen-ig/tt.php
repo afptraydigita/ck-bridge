@@ -245,7 +245,8 @@ function tt_daftar_alat(): array {
              'deskripsi' => ['type' => 'string', 'description' => 'caption lengkap (tautan + 5 tagar)'],
              'waktu' => ['type' => 'string', 'description' => 'ISO 8601 dengan zona, mis. 2026-11-30T11:00:00+07:00'],
              'label' => ['type' => 'string'],
-         ], 'required' => ['gambar', 'judul', 'deskripsi', 'waktu']]],
+             'hanya_simpan' => ['type' => 'boolean', 'description' => 'true = hanya unduh gambar + caption ke server (paket TikTok Studio / unduhan), TANPA mengirim draf API. waktu boleh dikosongkan.'],
+         ], 'required' => ['gambar', 'judul', 'deskripsi']]],
         ['name' => 'ig_tiktok_kirim_draf',
          'description' => 'Kirim carousel foto ke kotak masuk TikTok @ariefpaderi sebagai DRAF sekarang juga.',
          'inputSchema' => ['type' => 'object', 'properties' => [
@@ -287,6 +288,11 @@ function tt_jalankan(string $nama, array $a) {
                 $r = tt_kirim_draf($publik, (string) $a['judul'], (string) $a['deskripsi']);
                 return $r + ['kode' => $kode, 'jumlah_foto' => count($publik), 'unduh_zip' => tt_url_unduh($kode),
                     'catatan' => 'SEND_TO_USER_INBOX hanya berarti diterima TikTok; belum tentu tampil di aplikasi.'];
+            }
+            if (!empty($a['hanya_simpan'])) {
+                return ['disimpan' => true, 'kode' => $kode, 'jumlah_foto' => count($publik), 'foto' => $publik,
+                    'unduh_zip' => tt_url_unduh($kode),
+                    'catatan' => 'Hanya disimpan di server (tanpa draf API). Dipakai untuk TikTok Studio lewat Chrome Pragma atas permintaan AFP.'];
             }
             $t = strtotime((string) ($a['waktu'] ?? ''));
             if (!$t) throw new Exception('waktu (ISO 8601) wajib.');

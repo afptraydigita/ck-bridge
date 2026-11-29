@@ -1,0 +1,4 @@
+# Izinkan TikTok Studio (Chrome Pragma) mengambil gambar paket TikTok
+<IfModule mod_headers.c>
+Header set Access-Control-Allow-Origin "https://www.tiktok.com"
+</IfModule>
