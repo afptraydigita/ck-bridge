@@ -151,10 +151,15 @@ function tt_unduh_gambar(array $urls, string $kode): array {
     return $hasil;
 }
 
+/** Tautan unduhan ZIP gambar + caption untuk posting manual di ponsel. */
+function tt_url_unduh(string $kode): string {
+    return 'https://agen.cekricek.id/pragma/tt-unduh.php?k=' . rawurlencode($kode);
+}
+
 /** Bersihkan folder gambar yang lebih tua dari 4 hari. */
 function tt_bersihkan_foto(): void {
     foreach (glob(TT_FOTO_DIR . '/*', GLOB_ONLYDIR) ?: [] as $d) {
-        if (filemtime($d) < time() - 4 * 86400) { array_map('unlink', glob($d . '/*') ?: []); @rmdir($d); }
+        if (filemtime($d) < time() - 7 * 86400) { array_map('unlink', glob($d . '/*') ?: []); @rmdir($d); }
     }
 }
 
@@ -277,9 +282,11 @@ function tt_jalankan(string $nama, array $a) {
             if (empty($a['judul']) || empty($a['deskripsi'])) throw new Exception('judul dan deskripsi wajib.');
             $kode = date('Ymd-His') . '-' . substr(bin2hex(random_bytes(3)), 0, 6);
             $publik = tt_unduh_gambar($g, $kode);
+            @file_put_contents(TT_FOTO_DIR . '/' . $kode . '/caption.txt', (string) $a['judul'] . "\n\n" . (string) $a['deskripsi']);
             if ($nama === 'ig_tiktok_kirim_draf') {
                 $r = tt_kirim_draf($publik, (string) $a['judul'], (string) $a['deskripsi']);
-                return $r + ['kode' => $kode, 'jumlah_foto' => count($publik)];
+                return $r + ['kode' => $kode, 'jumlah_foto' => count($publik), 'unduh_zip' => tt_url_unduh($kode),
+                    'catatan' => 'SEND_TO_USER_INBOX hanya berarti diterima TikTok; belum tentu tampil di aplikasi.'];
             }
             $t = strtotime((string) ($a['waktu'] ?? ''));
             if (!$t) throw new Exception('waktu (ISO 8601) wajib.');
@@ -290,6 +297,8 @@ function tt_jalankan(string $nama, array $a) {
             $q = array_slice($q, -200);
             tt_antrean_simpan($q);
             return ['dijadwalkan' => true, 'kode' => $kode, 'waktu' => date('c', $t), 'jumlah_foto' => count($publik),
+                'unduh_zip' => tt_url_unduh($kode),
+                'catatan' => 'Draf TikTok dari aplikasi Sandbox tidak selalu tampil di kotak masuk walau statusnya SEND_TO_USER_INBOX. Sertakan tautan unduh_zip di laporan agar AFP bisa memposting manual.',
                 'menunggu' => count(array_filter($q, fn($b) => $b['status'] === 'menunggu'))];
 
         case 'ig_tiktok_antrean':
