@@ -9,7 +9,7 @@ foreach ($q as $x) if ($x['kode'] === '20261129-143922-d8fa71') $b = $x;
 if (!$b) { echo '{"galat":"butir tidak ada"}'; exit; }
 $r = tt_kirim_draf($b['foto'], $b['judul'], $b['deskripsi']);
 if (!empty($r['publish_id'])) {
-  foreach ($q as &$x) if ($x['kode'] === $b['kode']) { $x['publish_id_ulang'] = $r['publish_id']; $x['dikirim_ulang'] = date('c'); }
+  foreach ($q as &$x) if ($x['kode'] === $b['kode']) { $x['publish_id_ulang2'] = $r['publish_id']; $x['dikirim_ulang2'] = date('c'); }
   unset($x); tt_antrean_simpan($q);
   sleep(5); $r['status'] = tt_status_kiriman($r['publish_id']);
 }
