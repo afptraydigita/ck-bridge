@@ -1,0 +1,33 @@
+<!-- wp:heading -->
+<h2>Lirik Lagu Manado Gadis Batu Putih - Wulandari</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Pertama Kali Kita Lia Pangana<br>Sandiri Dudu Dibawah Pohong Busu<br>Ngana Pe Rambu Angin Ja Tiop<br>Bermain Sama Dengomba Di Pante</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Kadua Kali Kita Lia Pangana<br>Di Acara Tamang Pe Pesta Kaweng<br>Suka Kenalan Mar Kita Malo<br>Paksa Gete Stenga Baru Ilang Malo</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Wulan Dari Gadis Batu Putih<br>Satu Yang Kita Mobilang Inga Akang<br>Tape Cinta Kong Ngana Kaweng Deng Kita</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Wulan Dari Gadis Batu Putih<br>Kita Rela Batahang Dingin Di Atas Prao Katinting<br>Asal Ngana Mau Jadi Kita Pe Bini</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lihat juga:</strong> <a href="https://cekricek.id/lirik-lagu-manado-bukan-karena-terpaksa-loela-drakel/" data-type="post" data-id="178766">Lirik Lagu Manado Bukan Karena Terpaksa - Loela Drakel</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Manado Gadis Batu Putih - Wulandari</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://www.youtube.com/watch?v=_t-ZbNF-zJs","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=_t-ZbNF-zJs
+</div></figure>
+<!-- /wp:embed -->
