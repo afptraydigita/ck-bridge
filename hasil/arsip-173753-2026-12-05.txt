@@ -1,0 +1,39 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Argado Bona Ni Pinasa</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Arga do bona ni pinasa<br>Di angka halak na marroha</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nang lao hamu marhuta sada<br>Sai ingot bona ni pinasa</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ai nang dao i tu hutanta,<br>I do na hot di rohamu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sai ingot ari dung matua<br>Asa mulak hamu tu huta</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nang pe sude hamu mamora<br>Ni ingot ma tuhuta niba</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nang pangaranto saluhutna<br>Ingkon di ingot be hutana</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ai tano hatubuan I do<br>I do na sai hot tong-tong</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Mulak ma damang dung matua<br>Mulak sai mulak ma tu huta</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Argado Bona Ni Pinasa</strong></p>
+<!-- /wp:paragraph -->
