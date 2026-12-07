@@ -1,0 +1,47 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak:  Didok Dainang Ma Tu Au</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Damang Dainangi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Damang dainangi<br>Natua tuakki</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Jot jot doi tarilu ilu<br>Alani hapogosoni</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Natangis di sihabunian<br>Namekkel di sihapataran</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Alani hepeng nasoada<br>Pasingkolahon gellengnai</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Reff:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Didok dainang ma tu au<br>Sikkola damang hasian anak hu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Alai hudok ma mangalusi<br>Aha hepeng ta lao tusi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I anggo hepeng do nahurang amang<br>Tautang utang hasian anak hu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Alai hudok ma mangalusi<br>Aha garar na haduan (2x)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak:  Didok Dainang Ma Tu Au</strong></p>
+<!-- /wp:paragraph -->
