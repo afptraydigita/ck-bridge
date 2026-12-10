@@ -1,0 +1,39 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Podani Dainang</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Marsinggang ho inang<br>Di lage podomanmi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Manangiangkon, manangiangkon, manangiangkon<br>Hami gellengmon</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sai di memehon ho<br>Akka na denggani</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nagabe sulu, gabe sulu, gabe sulu<br>Di ngolu nami</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sabar do ho ale inang<br>Manganju anju hami gellengmon</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sian namenet sian namenet, sian namenet<br>Sahat ro di magodang</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ai gabe sulu podami<br>Di parngolu-ngoluokki</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Anggiat dapot au inang<br>Songon burjum parsondukki</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Podani Dainang</strong></p>
+<!-- /wp:paragraph -->
