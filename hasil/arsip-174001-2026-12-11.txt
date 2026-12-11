@@ -1,0 +1,31 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Tolu Sahundulan</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Tondong pangalopan podah<br>Jongjong nasiam ase roh hami marsombah</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Podahi nasima hanami nalepak<br>Ulang mallembang humbai adat</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>*<br>Nasiam penggual nami<br>Gual nasiam ma gondrang in</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sse manorotor hanamion<br>Namarsanina, namartondong,maranak boru</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Boru pangalopan gogo<br>Jongjong nasiam ase roh hanami mangelek</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Hobaskon nasiam ganupan horjata<br>Ulang tarbador hita humbani pestata<br>Back*</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Tolu Sahundulan</strong></p>
+<!-- /wp:paragraph -->
