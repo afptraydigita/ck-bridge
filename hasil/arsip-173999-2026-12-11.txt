@@ -1,5 +1,5 @@
 <!-- wp:paragraph -->
-<p><strong>Lirik Lagu Batak: Molo Huingot Molo Huingot Ma Sude  - Marsada Band</strong></p>
+<p><strong>Lirik Lagu Batak: Molo Huingot Molo Huingot Ma Sude  - Marsada Band</strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -159,5 +159,5 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><strong><strong>Lirik Lagu Batak: Molo Huingot Molo Huingot Ma Sude  - Marsada Band</strong></strong></p>
+<p><strong><strong>Lirik Lagu Batak: Molo Huingot Molo Huingot Ma Sude  - Marsada Band</strong></strong></p>
 <!-- /wp:paragraph -->
