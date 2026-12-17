@@ -1,0 +1,33 @@
+<!-- wp:heading -->
+<h2>Lirik Lagu Manado Bukan Karena Terpaksa - Loela Drakel</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Jangan doe ngana bilang<br>Laki…laki samua<br>Nyanda da beda<br>Biar torang pe dara<br>Samua…sama…sama merah</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Kalu dulu ngana perna<br>Saki hati deng laeng<br>Sapa pe salah<br>Jangan ngana se sama<br>Kita pe cinta deng dia pe cinta</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>O…sayang kita…nda rupa dia<br>Abis ngana pe manis<br>Abis ngana pe pasung<br>Kong kita kase tinggal</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>O…sayang kita nda rupa dia<br>Kita cinta pangana<br>Kita sayang pangana<br>Bukang karna terpaksa</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lihat juga:</strong> <a href="https://cekricek.id/lirik-lagu-manado-gadis-batu-putih-wulandari/" data-type="post" data-id="178828">Lirik Lagu Manado: Gadis Batu Putih - Wulandari</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Manado Bukan Karena Terpaksa - Loela Drakel</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://www.youtube.com/watch?v=e0upROY68nE","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=e0upROY68nE
+</div></figure>
+<!-- /wp:embed -->
