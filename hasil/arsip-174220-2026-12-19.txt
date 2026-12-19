@@ -1,0 +1,43 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak:  Ai Ho Do Borukku</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ho do borukku<br>Tappuk ni ate atekki</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ho do borukku<br>Tappuk ni pusu pusukki,</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Burju burju maho<br>Namarsikkola i</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Asa dapot ho<br>Na sinitta ni rohami</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Molo matua sogot ahu<br>Ho do manarihon ahu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Molo matinggang ahu inang<br>Ho do namanogu-nogu ahu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ai ho do borukku,<br>boru panggoaranhi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sai sahat ma da na di rohami.<br>Ai ho do borukku,</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>boru panggoaranhi<br>Sai sahatma da na di rohami</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak:  Ai Ho Do Borukku</strong></p>
+<!-- /wp:paragraph -->
