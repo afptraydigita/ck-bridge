@@ -1,0 +1,37 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Holan Di Angan Angan - Dorman Manik</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Dang Tarsesa Ahu Bohim Sian Rohangki<br>Sai Tongtong Do Dipingkiran Hi<br>Nang Pe Tung Hansit Pambahenanmi Tu Ahu<br>Dang Boi Huhalupahon I Sude</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Di Ari Minggu I Di Tingki I Marjanji Ho Tu Ahu Hasian<br>Naso Jadi Sirang Ahu Sian Ho<br>Hape Holan Di Hata Do Sude Angka Na Nidokmi Tu Ahu Ito<br>Cinta Ki Tu Ho Holan Di Angan-Angan</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ho Do Da Ito Na Mamukka Padan I Alai Ho Do Na Manimbil Siani<br>Lao Ho Dao Pasidingkon I Sude Di Hansiti Ho Do Rohangki<br>Di Ari Minggu I Di Tingki I Marjanji Ho Tu Au Hasian<br>Naso Jadi Sirang Ahu Sian Ho</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Hape Holan Di Hata Do Sude Angka Na Nidokmi Tu Ahu Ito<br>Cintaki Tu Ho Holan Di Angan-Angan<br>Nunga Tung Leleng Ito Dang Pajumpang Ahu Tu Ho Ale Dahasian<br>Mulak Ma Ho Tu Ahu Mangubati Sihol Na Dirohangkon<br>Au…</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Intro.. U..U..O..O..O..O..<br>Di Ari Minggu I Di Tingki I Marjanji Ho Tu Ahu Hasian<br>Naso Jadi Sirang Ahu Sian Ho<br>Hape Holan Di Hata Do Sude Angka Na Nidokmi Tu Ahu Ito<br>Cinta Ki Tu Ho Holan Di Angan Angan…<br>Ow..U..U..U<br>O..O..O..</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Hape Holan Di Hata Do Sude Angka Na Nidokmi Tu Ahu Ito<br>Cinta Ki Tu Ho Holan Di Angan-Angan<br>Cinta Ki Tu Ho Holan Di Angan-Angan</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: Holan Di Angan Angan - Dorman Manik</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:embed {"url":"https://www.youtube.com/watch?v=96shuo5TFYI","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=96shuo5TFYI
+</div></figure>
+<!-- /wp:embed -->
