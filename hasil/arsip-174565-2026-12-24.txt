@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: O, Tao Toba</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Angka dolok na timbo<br>Do manghaliangi ho.<br>O, tao toba na uli<br>Ro di halak na dao,<br>Tong manghasiholi ho.<br>O, tao toba na uli.<br>O, tao toba<br>Raja ni sudena tao,<br>Tao na sumurung<br>Na lumobi ulimi.<br>Umbaen masihol, saluhut ni<br>Nasa bangso, mamereng ho.<br>O, Tao Toba na uli.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong><strong>Lirik Lagu Batak: O, Tao Toba</strong></strong></p>
+<!-- /wp:paragraph -->
