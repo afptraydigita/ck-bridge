@@ -1,0 +1,43 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak:  Sapata Ni Anaktai</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sega nai pikkiran hi<br>Ditikki parsirangani</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Huingot ma anak tai<br>Hassit nai taonon ni</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Manetek ma da ilukki<br>Dinamanjalang tangan mi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Marsirang do hape ito<br>Naso marrokkapi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sapatani anaktai<br>Tung ise ma manjanghoni</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sapatani anaktai<br>Tu ho mai manang tu au</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Opputtai ma namanggomgom tondi mi<br>Napatiurhon dalan hangoluanmi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Martongani aseang ho<br>Tu halak silebani</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Marsada sada bulung au<br>Naso marsiadopani</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak:  Sapata Ni Anaktai</strong></p>
+<!-- /wp:paragraph -->
