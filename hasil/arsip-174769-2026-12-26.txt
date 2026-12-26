@@ -1,0 +1,35 @@
+<!-- wp:paragraph -->
+<p><strong>Uju Dingolukkon Ma Nian</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Hamu anakkon hu, tampukni pusu-pusuki<br>Pasabarma amang, pasabarma boru</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Laho pature-ture au.<br>Nungnga matua au jala sitogu togu on i</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>sulangon mangan ahu, Siparidion au<br>alani parsahitokki.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Somarlapatan marende, margondang, marembas hamu<br>Molo dung mate au.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Somarlapatan nauli, na denggan, patupaon mu<br>Molo dung mate au.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Uju di ngolukkon ma nian<br>Tupa ma bahen akka nadenggan</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Asa tarida sasude<br>Holong ni rohami, namarnatua-tua i</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Uju Dingolukkon Ma Nian</strong></p>
+<!-- /wp:paragraph -->
