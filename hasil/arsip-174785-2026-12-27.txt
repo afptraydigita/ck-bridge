@@ -1,0 +1,31 @@
+<!-- wp:paragraph -->
+<p><strong>Lirik Lagu Batak: O Inang Pangintubu - Viky Sianipar</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>O Inang Pangintubu<br>O Inang Nauli Basa Nauli Lagu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Unang Ma Malungun Ho<br>Marlas Niroha Ma Ho Di Portibion</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>O Inang Pangintubu<br>O Inang Nauli Basa Nauli Lagu</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Unang Ma Malungun Ho<br>Marlas Niroha Ma Ho Di Portibion</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sai Angka Na Jagarma Naro<br>Sai Angka Na Denggan Ma Tu Ho<br>Inong, Inong<br>Ganjang Ma Umurmi Jala Saur Matua<br>Dipasu-Pasu Tuhan Daging Nang Dohot Tondi Mi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sai Angka Na Jagarma Naro</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong><strong>Lirik Lagu Batak: O Inang Pangintubu - Viky Sianipar</strong></strong></p>
+<!-- /wp:paragraph -->
